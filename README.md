@@ -26,4 +26,5 @@ SnipSave listens for clipboard image events using the Windows Clipboard API. Whe
 
 ## License
 MIT
+
 <img width="533" height="419" alt="2026-07-18 15-40-50" src="https://github.com/user-attachments/assets/ef61eb1d-17ab-4e31-b74a-e5ba4991ca3d" />
